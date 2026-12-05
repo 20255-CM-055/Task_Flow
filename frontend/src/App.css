@@ -120,7 +120,7 @@ body {
     border: 1px solid #4f46e5 !important;
 }
 
-/* Dashboard Layout */
+
 
 .dashboard-layout {
     display: flex;
@@ -319,8 +319,6 @@ body {
     color: #b91c1c;
 }
 
-/* Task Form */
-
 .task-form-card {
     background: white;
     padding: 25px;
@@ -381,7 +379,7 @@ body {
         flex-direction: column;
     }
 }
-/* Fix authentication page colors */
+
 
 .auth-card {
     background: #ffffff;
@@ -410,7 +408,7 @@ body {
     color: #334155;
 }
 
-/* Small Dashboard UI Improvements */
+
 
 .dashboard-header h1 {
     color: #172033;

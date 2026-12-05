@@ -25,17 +25,6 @@ const [showLogoutConfirm, setShowLogoutConfirm] = useState(false);
     });
 
 
-    // const fetchTasks = async () => {
-    //     try {
-    //         setLoading(true);
-    //         const response = await API.get("/tasks", authConfig);
-    //         setTasks(response.data.tasks);
-    //     } catch (err) {
-    //         setError("Unable to fetch tasks.");
-    //     } finally {
-    //         setLoading(false);
-    //     }
-    // };
 
 
 const fetchTasks = async () => {
@@ -94,39 +83,6 @@ const fetchTasks = async () => {
         setShowForm(false);
     };
 
-//     const handleSubmit = async (e) => {
-//         e.preventDefault();
-//         setError("");
-
-//         try {
-//             const taskData = {
-//                 ...formData,
-//                 dueDate: formData.dueDate || null
-//             };
-
-//             console.log("Task data:", taskData);
-// console.log("Saved user:", user);
-// console.log("Saved token exists:", Boolean(token));
-
-//             if (editingTask) {
-//                 await API.put(
-//                     `/tasks/${editingTask._id}`,
-//                     taskData,
-//                     authConfig
-//                 );
-//             } else {
-//                 await API.post("/tasks", taskData, authConfig);
-//             }
-
-//             resetForm();
-//             fetchTasks();
-//         } catch (err) {
-//             setError(
-//                 err.response?.data?.message ||
-//                 "Unable to save task."
-//             );
-//         }
-//     };
 
 
 const handleSubmit = async (e) => {
@@ -192,20 +148,6 @@ const handleSubmit = async (e) => {
         setShowForm(true);
     };
 
-    // const handleDelete = async (id) => {
-    //     const confirmed = window.confirm(
-    //         "Are you sure you want to delete this task?"
-    //     );
-
-    //     if (!confirmed) return;
-
-    //     try {
-    //         await API.delete(`/tasks/${id}`, authConfig);
-    //         fetchTasks();
-    //     } catch (err) {
-    //         setError("Unable to delete task.");
-    //     }
-    // };
 
 const handleDelete = async (id) => {
     const confirmed = window.confirm(
